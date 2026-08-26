@@ -1,0 +1,24 @@
+you will be building complete professional wallet system for Jamilsoft Technologies
+
+App name: Jamilpay
+branding: generate idea branding from jamilsoft.com.ng
+platoform ownership: jamilsoft Technologies
+color theme: background - white. forground - obtain from its logo
+platform type: wallet, billing, vtu and data selling app obtain  resaling like  from flutterwave
+technologies:
+frontend : html, css, javascript  and tailwindcss
+backend: php and mysql
+payment gateway: flutterwave
+reference:
+obtain information and philosophy from jamilsoft.com.ng and in its founder website jamilsoft-bot.github.io
+
+data selling api: search the cheapest data selling api provider and connect, you can leave space to add it api keys on an admin dashboard
+
+
+flutterwave credentials:
+Public 
+FLWPUBK-c2895925a38aa54459b3cf4fb60c73fb-X
+Private  
+FLWSECK-6aaf4068dcc70863a01c19d3ec3ae759-1a016d7c297vt-X
+
+App setup: use web base installer
